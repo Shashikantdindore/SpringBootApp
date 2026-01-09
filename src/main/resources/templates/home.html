@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet"
+		integrity="sha384-GLhlTQ8iRABdZLl6O3oVMWSktQOp6b7In1Zl3/Jr59b6EGGoI1aFkw7cmDA6j6gD" crossorigin="anonymous">
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-w76AqPfDkMBDXo30jS1Sgez6pr3x5MlQ1ZAGC+nuZB+EYdgRZgiwxhTBTkF7CXvN"
+		crossorigin="anonymous"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+		integrity="sha512-SzlrxWUlpfuzQ+pcUCosxcglQRNAq/DZjVsC0lE40xsADsfeQoEypE+enwcOiGjk/bSuGGKHEyjSoQ1zVisanQ=="
+		crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<meta charset="UTF-8">
+	<title>Home</title>
+	<style type="text/css">
+		* {
+
+			margin: 0;
+			padding: 0;
+		}
+
+
+		#nav-bar {
+
+			position: sticky;
+			top: 0;
+			z-index: 10;
+
+
+
+		}
+
+		.navbar-brand {
+
+			height: 50px;
+			padding-left: 40px;
+
+		}
+
+		.navbar-nav li {
+			padding: 5px 4px;
+			padding-left: 5px;
+
+		}
+
+		.navbar-nav li a {
+			text-align: right;
+			float: left;
+			font-weight: bold;
+		}
+
+		#nav-bar ul li a:hover {
+
+
+			color: rgb(128, 0, 255) !important;
+		}
+
+		.navbar {
+
+			background-color: white;
+			
+		}
+
+		.navbar-toggler {
+
+			border: none !important;
+		}
+
+		.nav-link {
+
+
+			color: #555;
+			font-weight: 600;
+			font-size: 16px;
+		}
+
+
+
+		#slider {
+			width: 100%;
+			height: 200%;
+			background-repeat: no-repeat;
+			background-size: cover;
+
+
+
+		}
+
+		.carousel-caption {
+
+			top: 30%;
+			transform: translateY(-50%);
+			bottom: initial !important;
+
+		}
+
+		.carousel-caption h3 {
+			color: aliceblue;
+			font-size: 60px;
+			font-weight: 800px;
+			margin-top: 300px;
+			;
+		}
+
+		.carousel-caption h6 {
+			color: darkgreen;
+			font-size: 30px;
+		}
+
+		.carousel-caption button {
+
+			font-size: 20px;
+			background-color: crimson;
+			border-radius: 8px;
+			padding: 10px 40px;
+		}
+
+		.carousel-caption span {
+
+			color: mediumvioletred;
+		}
+		
+		.carousel-control-prev{
+			
+
+    
+    height: 450px;
+    margin-top: 153px;
+ 
+			
+			
+		}
+		
+		.carousel-control-next{
+			
+
+    
+    height: 450px;
+    margin-top: 153px;
+ 
+			
+			
+		}
+
+		img {
+
+			height: 700px;
+			width: 800px;
+		}
+
+		video {
+
+			width: 1500px;
+			height: 700px;
+			
+
+		}
+
+		.info h2 {
+
+
+			margin-left: 900px;
+			margin-top: -600px;
+			margin-bottom: 600px;
+
+
+
+
+
+		}
+
+		.info p {
+
+
+			margin-left: 950px;
+			margin-top: -600px;
+			margin-bottom: 400px;
+			font-size: 20px;
+
+
+		}
+		.info span
+		{
+			color: mediumvioletred;
+			
+			
+			
+		}
+	</style>
+
+</head>
+
+<div>
+
+	<!----naviation-->
+
+	<section id="nav-bar">
+
+		<nav class="navbar navbar-expand-lg ">
+
+			<a class="navbar-brand" href="home">Santalun.IN</a>
+			<button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+				data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+				aria-label="Toggle navigation">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+			<div class="collapse navbar-collapse" id="navbarSupportedContent">
+				<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+					<li class="nav-item">
+						<a class="nav-link active" href="#"></i>Home</a>
+					</li>
+					<li class="nav-item ">
+						<a class="nav-link active" href="#">About
+							us</a>
+					</li>
+
+					<li class="nav-item">
+						<a class="nav-link active" href="vprod">
+								Products</a>
+					</li>
+					
+					<li class="nav-item">
+						<a class="nav-link active" href="gallary">
+								Gallary</a>
+					</li>
+
+
+
+					<li class="nav-item">
+						<a class="nav-link active" href="contact">Contact</a>
+					</li>
+
+					<form class="d-flex" style="margin-left: 700px;">
+
+						<a href="Loginuser"><button class="btn btn-light" type="submit">Login</button></a>&nbsp;&nbsp;
+						<a href="Regiuser"><button class="btn btn-light" type="submit">Register</button></a>
+					</form>
+				</ul>
+
+			</div>
+
+		</nav>
+
+
+	</section>
+
+	<!----Slider-->
+
+	<div id="slider">
+		<div class="conatiner-fluid">
+			<div class="row">
+				<div class="col-12">
+
+					<div id="carouselExampleRide" class="carousel slide" data-bs-ride="true">
+						<div class="carousel-inner">
+							<div class="carousel-item active">
+								
+								
+								<img src="homebck.jpg" class="d-block w-100" height="440px" width="440px" alt="Not found">
+								
+							
+
+
+
+
+								<div class="carousel-caption">
+									<h3> Santalun <span>YOGA</span> Center </h3>
+									<h6>“Yoga allows you to find an inner peace that is not ruffled and riled by the endless stresses and struggles of life”</h6><br><br>
+
+								</div>
+
+							</div>
+							<div class="carousel-item">
+								<img src="slid2.jpg" class="d-block w-100" height="440px" width="440px" alt="Not found">
+								<div class="carousel-caption">
+									<h3>Your Dream</h3>
+
+								</div>
+							</div>
+							<div class="carousel-item">
+								<img src="anim1.jpg" class="d-block w-100" height="440px" width="440px" alt="Not found">
+							</div>
+							<div class="carousel-item">
+								<img src="med.jpg" class="d-block w-100" height="440px" width="440px" alt="Not found">
+							</div>
+							<div class="carousel-item">
+								<img src="bck.jpg" class="d-block w-100" height="440px" width="440px" alt="Not found">
+							</div>
+						</div>
+						<button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleRide"
+							data-bs-slide="prev">
+							<span class="carousel-control-prev-icon" aria-hidden="true"></span>
+							<span class="visually-hidden">Previous</span>
+						</button>
+						<button class="carousel-control-next" type="button" data-bs-target="#carouselExampleRide"
+							data-bs-slide="next">
+							<span class="carousel-control-next-icon" aria-hidden="true"></span>
+							<span class="visually-hidden">Next</span>
+						</button>
+
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+</div>
+
+<div class="info">
+
+	<img src="homepng.png">
+
+
+	<h2 class="display-5"><span>About</span> Us</h2>
+	<br>
+	<p>We are dedicated to helping you find balance, strength, and peace through the practice of yoga. Whether you are a
+		beginner or an experienced practitioner, our community is here to support you on your journey.<br>
+		Our classes are designed to be accessible to all levels, with a focus on mindfulness, breath, and alignment. We
+		offer a variety of styles, including Hatha, Vinyasa, Restorative, and Yin, so you can find the practice that
+		best suits your needs.</p>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="footer bg-light">
+
+	<!-- Footer -->
+	<footer class="footer text-center text-black">
+		<!-- Grid container -->
+		<div class="container p-4 bg-light">
+			<a href="home">Back to Top</a>
+			<!-- Section: Social media -->
+			<section class="mb-4">
+				<!-- Facebook -->
+				<a class="btn btn-outline-dark btn-floating m-1" href="https://www.facebook.com/" role="button"><i
+						class="fab fa-facebook-f"></i></a>
+
+				<!-- Google -->
+				<a class="btn btn-outline-dark btn-floating m-1" href="https://www.google.co.in/" role="button"><i
+						class="fab fa-google"></i></a>
+
+				<!-- Instagram -->
+				<a class="btn btn-outline-dark btn-floating m-1" href="https://www.instagram.com/" role="button"><i
+						class="fab fa-instagram"></i></a>
+
+				<!-- Linkedin -->
+				<a class="btn btn-outline-dark btn-floating m-1" href="https://in.linkedin.com/" role="button"><i
+						class="fab fa-linkedin-in"></i></a>
+
+				<!-- Github -->
+				<a class="btn btn-outline-dark btn-floating m-1" href="https://github.com/" role="button"><i
+						class="fab fa-github"></i></a>
+			</section>
+			<!-- Section: Social media -->
+
+			<!-- Section: Form -->
+			<section class="">
+				<form action="">
+					<!--Grid row-->
+					<div class="row d-flex justify-content-center">
+						<!--Grid column-->
+						<div class="col-auto">
+							<p class="pt-2">
+								<strong>Sign up for our newsletter</strong>
+							</p>
+						</div>
+						<!--Grid column-->
+
+						<!--Grid column-->
+						<div class="col-md-5 col-12">
+							<!-- Email input -->
+							<div class="form-outline form-white mb-4">
+								<input type="email" id="form5Example21" class="form-control" />
+								<label class="form-label" for="form5Example21">Email address</label>
+							</div>
+						</div>
+						<!--Grid column-->
+
+						<!--Grid column-->
+						<div class="col-auto">
+							<!-- Submit button -->
+							<button type="submit" class="btn btn-outline-dark mb-4">
+								Subscribe
+							</button>
+						</div>
+						<!--Grid column-->
+					</div>
+					<!--Grid row-->
+				</form>
+			</section>
+			<!-- Section: Form -->
+
+			<!-- Section: Text -->
+			<section class="mb-4">
+				<p>
+					“Yoga means addition - addition of energy, strength and beauty to body, mind and soul.”
+				</p>
+			</section>
+			<!-- Section: Text -->
+
+			<!-- Section: Links -->
+			<section class="">
+				<!--Grid row-->
+				<div class="row">
+					<!--Grid column-->
+					<div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+
+
+						<ul class="list-unstyled mb-0">
+							<li>
+								<a href="#" class="text-black">Home</a>
+							</li>
+						</ul>
+					</div>
+					<!--Grid column-->
+
+					<!--Grid column-->
+					<div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+
+						<ul class="list-unstyled mb-0">
+							<li>
+								<a href="#" class="text-dark">About Us</a>
+							</li>
+						</ul>
+					</div>
+					<!--Grid column-->
+
+					<!--Grid column-->
+					<div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+
+
+						<ul class="list-unstyled mb-0">
+							<li>
+								<a href="#" class="text-dark">Products</a>
+							</li>
+						</ul>
+					</div>
+					<!--Grid column-->
+
+					<!--Grid column-->
+					<div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+
+						<ul class="list-unstyled mb-0">
+							<li>
+								<a href="#!" class="text-dark">Contact</a>
+							</li>
+						</ul>
+					</div>
+					<!--Grid column-->
+				</div>
+				<!--Grid row-->
+			</section>
+			<!-- Section: Links -->
+		</div>
+		<!-- Grid container -->
+
+		<!-- Copyright -->
+		<div class="text-center p-3" style="background-color:#EDDBC7;">
+			<strong class="text-black">© 2023 Copyright:</strong>
+			<a class="text-black" href="#"><strong><em> Santalun Yoga Center</em> </strong></a>
+		</div>
+		<!-- Copyright -->
+	</footer>
+	<!-- Footer -->
+
+
+</div>
+
+
+</body>
+
+</html>
